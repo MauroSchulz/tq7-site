@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="titulo">
+  <title id="titulo">Ilustração: moinho triturando sucata de plástico em pedaços menores</title>
+  <style>
+    .rotor { transform-box: fill-box; transform-origin: center; animation: girar 1.4s linear infinite; }
+    .filme { animation: cair 2.4s ease-in infinite; }
+    .filme.b { animation-delay: .8s; }
+    .filme.c { animation-delay: 1.6s; }
+    .lasca { animation: pingar 1.2s ease-in infinite; }
+    .lasca.b { animation-delay: .4s; }
+    .lasca.c { animation-delay: .8s; }
+    @keyframes girar { to { transform: rotate(360deg); } }
+    @keyframes cair { 0% { transform: translateY(-26px); opacity: 0; } 25% { opacity: 1; } 100% { transform: translateY(36px); opacity: 0; } }
+    @keyframes pingar { 0% { transform: translateY(0); opacity: 0; } 20% { opacity: 1; } 100% { transform: translateY(34px); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="320" height="220" rx="18" fill="#e3ebdf"/>
+  <rect y="182" width="320" height="38" fill="#c3cfbe"/>
+  <!-- filme plástico entrando -->
+  <g fill="#f8faf6" stroke="#9aa79c" stroke-width="1.5">
+    <path class="filme" d="M140 30 q10 -8 20 0 t20 0 l-4 12 q-10 6 -18 0 t-18 2z"/>
+    <path class="filme b" d="M170 26 q8 -6 16 0 t16 0 l-3 10 q-8 5 -15 0 t-14 2z"/>
+    <path class="filme c" d="M120 28 q8 -6 16 0 t16 0 l-3 10 q-8 5 -15 0 t-14 2z"/>
+  </g>
+  <!-- funil -->
+  <path d="M104 58 H226 L198 104 H132Z" fill="#23784a"/>
+  <path d="M116 64 H214 L192 98 H138Z" fill="#1f2a22" opacity=".35"/>
+  <!-- corpo -->
+  <rect x="112" y="104" width="106" height="64" rx="8" fill="#2f4a36"/>
+  <circle cx="165" cy="136" r="23" fill="#1f2a22"/>
+  <g class="rotor" fill="#c3cabd">
+    <path d="M165 136 L165 116 L172 122Z"/>
+    <path d="M165 136 L182 146 L174 149Z"/>
+    <path d="M165 136 L148 146 L150 138Z"/>
+    <circle cx="165" cy="136" r="5" fill="#9aa79c"/>
+  </g>
+  <circle cx="165" cy="136" r="23" fill="none" stroke="#4fbf7a" stroke-width="3"/>
+  <!-- motor -->
+  <rect x="218" y="122" width="44" height="38" rx="6" fill="#9aa79c"/>
+  <path d="M226 126 V156 M234 126 V156 M242 126 V156 M250 126 V156" stroke="#7d8a7f" stroke-width="3"/>
+  <rect x="212" y="134" width="8" height="14" fill="#1f2a22"/>
+  <!-- pés -->
+  <rect x="120" y="168" width="10" height="16" fill="#1f2a22"/>
+  <rect x="200" y="168" width="10" height="16" fill="#1f2a22"/>
+  <rect x="226" y="160" width="8" height="24" fill="#1f2a22"/>
+  <!-- saída e caixa -->
+  <path d="M112 150 L84 150 L78 160 L112 160Z" fill="#23784a"/>
+  <g fill="#f4f7f2" stroke="#9aa79c" stroke-width="1">
+    <rect class="lasca" x="80" y="160" width="6" height="4" rx="1"/>
+    <rect class="lasca b" x="88" y="160" width="5" height="4" rx="1"/>
+    <rect class="lasca c" x="84" y="160" width="6" height="3" rx="1"/>
+  </g>
+  <path d="M40 166 H126 L120 200 H46Z" fill="#b9cbb9"/>
+  <g fill="#f4f7f2" stroke="#9aa79c" stroke-width="1">
+    <rect x="56" y="170" width="7" height="5" rx="1" transform="rotate(-12 59 172)"/>
+    <rect x="66" y="168" width="6" height="4" rx="1" transform="rotate(18 69 170)"/>
+    <rect x="76" y="171" width="8" height="5" rx="1"/>
+    <rect x="88" y="169" width="6" height="4" rx="1" transform="rotate(-20 91 171)"/>
+    <rect x="98" y="171" width="7" height="5" rx="1" transform="rotate(10 101 173)"/>
+    <rect x="108" y="169" width="6" height="4" rx="1"/>
+  </g>
+  <path d="M40 166 H126" stroke="#2f4a36" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="titulo">
+  <title id="titulo">Ilustração: o plástico derretido é cortado em grânulos</title>
+  <style>
+    .faca { transform-box: fill-box; transform-origin: center; animation: girar 1s linear infinite; }
+    .fio { stroke-dasharray: 8 6; animation: fluir .8s linear infinite; }
+    .grao { animation: cair 1.4s ease-in infinite; }
+    .grao.b { animation-delay: .35s; }
+    .grao.c { animation-delay: .7s; }
+    .grao.d { animation-delay: 1.05s; }
+    @keyframes girar { to { transform: rotate(360deg); } }
+    @keyframes fluir { to { stroke-dashoffset: -14; } }
+    @keyframes cair { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translateY(40px); opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="320" height="220" rx="18" fill="#e3ebdf"/>
+  <rect y="182" width="320" height="38" fill="#c3cfbe"/>
+  <!-- fios chegando -->
+  <g fill="none" stroke="#c9b48c" stroke-width="4" stroke-linecap="round">
+    <path class="fio" d="M10 70 C50 70 70 82 120 88"/>
+    <path class="fio" d="M10 80 C50 80 70 92 120 96"/>
+    <path class="fio" d="M10 90 C50 90 70 100 120 104"/>
+  </g>
+  <!-- rolos de puxar -->
+  <circle cx="104" cy="82" r="9" fill="#9aa79c"/><circle cx="104" cy="110" r="9" fill="#9aa79c"/>
+  <!-- cortador -->
+  <rect x="118" y="58" width="82" height="76" rx="10" fill="#2f4a36"/>
+  <circle cx="159" cy="96" r="26" fill="#1f2a22"/>
+  <g class="faca" fill="#c3cabd">
+    <rect x="156" y="72" width="6" height="48" rx="2"/>
+    <rect x="135" y="93" width="48" height="6" rx="2"/>
+    <circle cx="159" cy="96" r="6" fill="#9aa79c"/>
+  </g>
+  <circle cx="159" cy="96" r="26" fill="none" stroke="#4fbf7a" stroke-width="3"/>
+  <rect x="200" y="78" width="30" height="34" rx="5" fill="#9aa79c"/>
+  <!-- saída -->
+  <path d="M140 134 H178 L170 148 H148Z" fill="#23784a"/>
+  <g>
+    <ellipse class="grao" cx="152" cy="150" rx="3.5" ry="2.6" fill="#c9b48c"/>
+    <ellipse class="grao b" cx="160" cy="150" rx="3.5" ry="2.6" fill="#eeeeea" stroke="#b9c2b6"/>
+    <ellipse class="grao c" cx="166" cy="150" rx="3.5" ry="2.6" fill="#6f8a7c"/>
+    <ellipse class="grao d" cx="156" cy="150" rx="3.5" ry="2.6" fill="#25282b"/>
+  </g>
+  <!-- montes de granulado, um por cor -->
+  <path d="M106 182 Q159 138 212 182Z" fill="#c9b48c"/>
+  <g fill="#b59f72">
+    <ellipse cx="136" cy="174" rx="3.5" ry="2.5"/><ellipse cx="148" cy="166" rx="3.5" ry="2.5"/><ellipse cx="160" cy="161" rx="3.5" ry="2.5"/>
+    <ellipse cx="172" cy="166" rx="3.5" ry="2.5"/><ellipse cx="184" cy="174" rx="3.5" ry="2.5"/><ellipse cx="154" cy="176" rx="3.5" ry="2.5"/>
+    <ellipse cx="166" cy="177" rx="3.5" ry="2.5"/><ellipse cx="144" cy="179" rx="3.5" ry="2.5"/><ellipse cx="176" cy="179" rx="3.5" ry="2.5"/>
+  </g>
+  <path d="M22 182 Q48 154 74 182Z" fill="#6f8a7c"/>
+  <path d="M222 182 Q245 156 268 182Z" fill="#eeeeea" stroke="#c9d0c5"/>
+  <path d="M272 182 Q292 158 312 182Z" fill="#25282b"/>
+</svg>
