@@ -82,6 +82,33 @@ function revelarPassados() {
   });
 }
 
+/* ---------- Título da página inicial: entra palavra por palavra ---------- */
+document.querySelectorAll('.titulo-animado').forEach((titulo) => {
+  let i = 0;
+  const separar = (no) => {
+    [...no.childNodes].forEach((filho) => {
+      if (filho.nodeType === Node.ELEMENT_NODE) { separar(filho); return; }
+      if (filho.nodeType !== Node.TEXT_NODE) return;
+      const pedacos = document.createDocumentFragment();
+      filho.textContent.split(/(\s+)/).forEach((parte) => {
+        if (!parte) return;
+        if (/^\s+$/.test(parte)) { pedacos.append(parte); return; }
+        const palavra = document.createElement('span');
+        palavra.className = 'palavra';
+        palavra.style.setProperty('--i', i++);
+        palavra.textContent = parte;
+        pedacos.append(palavra);
+      });
+      filho.replaceWith(pedacos);
+    });
+  };
+  separar(titulo);
+  titulo.classList.add('pronto');
+});
+
+/* Foto da abertura desce mais devagar que a página (efeito de profundidade) */
+const fotoAbertura = document.querySelector('.abertura-inicio .abertura-foto');
+
 /* ---------- Cabeçalho, barra de progresso e botão de voltar ao topo ---------- */
 let agendado = false;
 function aoRolar() {
@@ -91,6 +118,7 @@ function aoRolar() {
   topo?.classList.toggle('rolado', y > 20);
   voltar.classList.toggle('visivel', y > 700);
   if (observador) revelarPassados();
+  if (fotoAbertura && !semMovimento && y < window.innerHeight * 1.2) fotoAbertura.style.translate = `0 ${Math.round(y * 0.3)}px`;
   agendado = false;
 }
 window.addEventListener('scroll', () => {
