@@ -19,27 +19,27 @@
     @keyframes fluir { to { stroke-dashoffset: -14; } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .onda { opacity: .7; } }
   </style>
-  <rect width="320" height="220" rx="18" fill="#e3ebdf"/>
-  <rect y="182" width="320" height="38" fill="#c3cfbe"/>
+  <rect width="320" height="220" rx="18" fill="#e1edf1"/>
+  <rect y="182" width="320" height="38" fill="#bfd0dc"/>
   <!-- funil com material moído -->
-  <path d="M56 44 H108 L94 86 H70Z" fill="#23784a"/>
-  <rect x="72" y="84" width="20" height="12" fill="#23784a"/>
-  <g fill="#f4f7f2" stroke="#9aa79c" stroke-width="1">
+  <path d="M56 44 H108 L94 86 H70Z" fill="#0a7396"/>
+  <rect x="72" y="84" width="20" height="12" fill="#0a7396"/>
+  <g fill="#f3f7f8" stroke="#8fa3b1" stroke-width="1">
     <rect x="66" y="50" width="7" height="5" rx="1"/><rect x="77" y="48" width="6" height="4" rx="1" transform="rotate(15 80 50)"/>
     <rect x="88" y="51" width="7" height="5" rx="1"/><rect x="72" y="58" width="6" height="4" rx="1" transform="rotate(-10 75 60)"/>
     <rect x="83" y="58" width="7" height="5" rx="1"/>
   </g>
   <!-- motor -->
-  <rect x="14" y="88" width="46" height="46" rx="6" fill="#2f4a36"/>
-  <circle cx="37" cy="111" r="11" fill="#1f2a22"/><circle cx="37" cy="111" r="4" fill="#9aa79c"/>
+  <rect x="14" y="88" width="46" height="46" rx="6" fill="#044677"/>
+  <circle cx="37" cy="111" r="11" fill="#04233b"/><circle cx="37" cy="111" r="4" fill="#8fa3b1"/>
   <!-- cilindro -->
-  <rect x="60" y="94" width="202" height="34" rx="6" fill="#9aa79c"/>
+  <rect x="60" y="94" width="202" height="34" rx="6" fill="#8fa3b1"/>
   <g clip-path="url(#janela)">
     <rect x="84" y="102" width="168" height="18" fill="url(#calor)"/>
-    <path class="rosca" d="M68 120 L76 102 L84 120 L92 102 L100 120 L108 102 L116 120 L124 102 L132 120 L140 102 L148 120 L156 102 L164 120 L172 102 L180 120 L188 102 L196 120 L204 102 L212 120 L220 102 L228 120 L236 102 L244 120 L252 102 L260 120" fill="none" stroke="#1f2a22" stroke-width="3" stroke-linejoin="round"/>
+    <path class="rosca" d="M68 120 L76 102 L84 120 L92 102 L100 120 L108 102 L116 120 L124 102 L132 120 L140 102 L148 120 L156 102 L164 120 L172 102 L180 120 L188 102 L196 120 L204 102 L212 120 L220 102 L228 120 L236 102 L244 120 L252 102 L260 120" fill="none" stroke="#04233b" stroke-width="3" stroke-linejoin="round"/>
   </g>
   <!-- resistências de aquecimento -->
-  <g fill="#2f4a36">
+  <g fill="#044677">
     <rect x="98" y="88" width="16" height="46" rx="3"/><rect x="140" y="88" width="16" height="46" rx="3"/>
     <rect x="182" y="88" width="16" height="46" rx="3"/><rect x="224" y="88" width="16" height="46" rx="3"/>
   </g>
@@ -50,14 +50,14 @@
     <path class="onda d" d="M232 82 q-4 -6 0 -12 t0 -12"/>
   </g>
   <!-- matriz e saída -->
-  <rect x="262" y="98" width="14" height="26" rx="2" fill="#1f2a22"/>
+  <rect x="262" y="98" width="14" height="26" rx="2" fill="#04233b"/>
   <g fill="none" stroke="#c9b48c" stroke-width="4" stroke-linecap="round">
     <path class="fio" d="M276 104 C290 104 296 112 312 120"/>
     <path class="fio" d="M276 111 C290 111 296 120 312 128"/>
     <path class="fio" d="M276 118 C290 118 296 128 312 136"/>
   </g>
   <!-- base -->
-  <rect x="40" y="134" width="240" height="10" rx="3" fill="#1f2a22"/>
-  <rect x="56" y="144" width="10" height="40" fill="#1f2a22"/>
-  <rect x="254" y="144" width="10" height="40" fill="#1f2a22"/>
+  <rect x="40" y="134" width="240" height="10" rx="3" fill="#04233b"/>
+  <rect x="56" y="144" width="10" height="40" fill="#04233b"/>
+  <rect x="254" y="144" width="10" height="40" fill="#04233b"/>
 </svg>
